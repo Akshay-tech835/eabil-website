@@ -1,0 +1,28 @@
+{
+  "index.html": {
+    "file": "assets/index-BvAg9X-z.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-C8nxvC5O.css"
+    ],
+    "assets": [
+      "assets/bootstrap-icons-BtvjY1KL.woff2",
+      "assets/bootstrap-icons-BOrJxbIo.woff",
+      "assets/hero-bg-DP_h3F8G.png"
+    ]
+  },
+  "src/assets/img/hero-bg.png": {
+    "file": "assets/hero-bg-DP_h3F8G.png",
+    "src": "src/assets/img/hero-bg.png"
+  },
+  "src/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff": {
+    "file": "assets/bootstrap-icons-BOrJxbIo.woff",
+    "src": "src/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff"
+  },
+  "src/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2": {
+    "file": "assets/bootstrap-icons-BtvjY1KL.woff2",
+    "src": "src/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2"
+  }
+}
